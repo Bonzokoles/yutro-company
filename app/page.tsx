@@ -31,21 +31,21 @@ export default function Home() {
       {/* Feature Bento Grid (Simplified) */}
       <section className="max-w-6xl mx-auto px-4 py-24 grid grid-cols-1 md:grid-cols-3 gap-6">
         <div className="p-8 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-zinc-700 transition-all">
-          <div className="w-12 h-12 bg-blue-600/20 rounded-lg flex items-center justify-center mb-6 text-blue-500 text-2xl">⚡</div>
+          <div className="w-12 h-12 bg-blue-600/20 rounded-lg flex items-center justify-center mb-6 text-blue-500 text-2xl font-mono">AI</div>
           <h3 className="text-xl font-bold mb-2 text-white">OpisAI (MOA)</h3>
           <p className="text-zinc-400 text-sm">
             Mieszanka agentów (Claude + DeepSeek) dla najwyższej jakości copywritingu.
           </p>
         </div>
         <div className="p-8 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-zinc-700 transition-all">
-          <div className="w-12 h-12 bg-purple-600/20 rounded-lg flex items-center justify-center mb-6 text-purple-500 text-2xl">🤖</div>
+          <div className="w-12 h-12 bg-purple-600/20 rounded-lg flex items-center justify-center mb-6 text-purple-500 text-2xl font-mono">GP</div>
           <h3 className="text-xl font-bold mb-2 text-white">SklepGPT</h3>
           <p className="text-zinc-400 text-sm">
             Chatbot z pełnym dostępem do stanów magazynowych i trackingiem zamówień.
           </p>
         </div>
         <div className="p-8 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-zinc-700 transition-all">
-          <div className="w-12 h-12 bg-emerald-600/20 rounded-lg flex items-center justify-center mb-6 text-emerald-500 text-2xl">🎬</div>
+          <div className="w-12 h-12 bg-emerald-600/20 rounded-lg flex items-center justify-center mb-6 text-emerald-500 text-2xl font-mono">SF</div>
           <h3 className="text-xl font-bold mb-2 text-white">ShortsFactory</h3>
           <p className="text-zinc-400 text-sm">
             Zamień kartę produktu w wiralowy YouTube Short w 60 sekund.
