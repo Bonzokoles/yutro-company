@@ -17,11 +17,13 @@ export default function Home() {
       </p>
 
       <h1 style={{ fontSize: 'clamp(2.5rem, 8vw, 5rem)', fontWeight: 700, lineHeight: 1.05, margin: '0 0 1.5rem', color: '#fff' }}>
-        AI dla e-commerce.
+        AI dla commerce — i nie tylko.
       </h1>
 
-      <p style={{ fontSize: '1rem', color: '#555', maxWidth: '400px', lineHeight: 1.7, margin: '0 0 3rem' }}>
-        Opisy produktów, chatboty i wideo — generowane automatycznie.
+      <p style={{ fontSize: '1rem', color: '#555', maxWidth: '480px', lineHeight: 1.7, margin: '0 0 3rem' }}>
+        Narzędzia AI do e-commerce, codziennej pracy biurowej i wszędzie tam,
+        gdzie potrzebujesz więcej niż arkusz kalkulacyjny.
+        Opisy produktów, chatboty, wideo, automatyzacja procesów.
         Wkrótce w early access.
       </p>
 
